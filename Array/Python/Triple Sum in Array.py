@@ -1,4 +1,5 @@
 # Function to print all distinct triplet in the list with the given sum
+import utils.session
 def printAllTriplets(A, target):
 
     # sort the list in ascending order
